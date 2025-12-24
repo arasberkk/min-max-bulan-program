@@ -1,0 +1,20 @@
+public class maxmin {
+    public static void main(String[] args) {
+        int[] list ={1,2,3,4,5,6,7,8};
+
+        int min = list[0];
+        int max = list[0];
+
+        for(int i:list){
+            if(i < min) {
+                min = i;
+            }
+            if(i > max){
+            max = i;
+            }
+        }
+        System.out.println("minimum değer : "+ min);
+        System.out.println("maximum değer : "+ max);
+
+    }
+}
